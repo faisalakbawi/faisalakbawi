@@ -1,0 +1,22 @@
+# Hi, I'm Faisal
+
+I build AI and data projects, with a focus on **AI engineering**: retrieval (RAG), evaluation, fine-tuning and LLM tooling, plus the web and database work around them. I work in Arabic and English.
+
+All projects here are built with AI assistance: an AI assistant writes and tests the code while I direct the work. Each README says what was measured, including what did not work.
+
+## Projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| [arabic-news-classifier-pytorch](https://github.com/faisalakbawi/arabic-news-classifier-pytorch) | TextCNN for Arabic news topics, 7 classes, 92.1% test accuracy. A TF-IDF baseline scored 94.5%, and the README says so. | PyTorch, scikit-learn |
+| [crypto-markets-dashboard](https://github.com/faisalakbawi/crypto-markets-dashboard) | Arabic/English crypto dashboard with IQD, SAR and AED prices and its own market-mood gauge. | Next.js, TypeScript, PostgreSQL |
+| [finance-news-tracker](https://github.com/faisalakbawi/finance-news-tracker) | Arabic/English finance news from 6 RSS feeds, search, filters and charts. | Next.js, TypeScript, PostgreSQL |
+| [faisalbot-ai-analyst](https://github.com/faisalakbawi/faisalbot-ai-analyst) | Early AI data cleaning and analysis app (2025). | Python, LangChain |
+
+More AI-engineering projects (RAG with evaluation and fine-tuning, tool-using agents) are being added.
+
+## Skills
+
+- **AI / ML:** PyTorch, scikit-learn, text classification, retrieval and evaluation
+- **Web and data:** React, Next.js, TypeScript, PostgreSQL, Python
+- **BI (basic):** Power BI, Tableau
