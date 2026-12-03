@@ -8,13 +8,14 @@ All projects here are built with AI assistance: an AI assistant writes and tests
 
 | Project | What it is | Stack |
 |---|---|---|
+| [finance-tool-agent-eval](https://github.com/faisalakbawi/finance-tool-agent-eval) | Tool-using agent and evaluation harness: a 0.5B local LLM scored 2/44 zero-shot and 18/44 with examples on a JSON tool-call protocol; failure analysis included. | Python, transformers |
 | [arabic-english-finance-rag](https://github.com/faisalakbawi/arabic-english-finance-rag) | Retrieval over Arabic news and English Wikipedia (26,900 passages): BM25 + embedding hybrid, a 106-question eval with numbers, and a fine-tuning run that made results worse (documented). FastAPI + web UI. | Python, FastAPI, sentence-transformers |
 | [arabic-news-classifier-pytorch](https://github.com/faisalakbawi/arabic-news-classifier-pytorch) | TextCNN for Arabic news topics, 7 classes, 92.1% test accuracy. A TF-IDF baseline scored 94.5%, and the README says so. | PyTorch, scikit-learn |
 | [crypto-markets-dashboard](https://github.com/faisalakbawi/crypto-markets-dashboard) | Arabic/English crypto dashboard with IQD, SAR and AED prices and its own market-mood gauge. | Next.js, TypeScript, PostgreSQL |
 | [finance-news-tracker](https://github.com/faisalakbawi/finance-news-tracker) | Arabic/English finance news from 6 RSS feeds, search, filters and charts. | Next.js, TypeScript, PostgreSQL |
 | [faisalbot-ai-analyst](https://github.com/faisalakbawi/faisalbot-ai-analyst) | Early AI data cleaning and analysis app (2025). | Python, LangChain |
 
-More AI-engineering projects (tool-using agents with evaluation) are being added.
+More AI-engineering projects are being added.
 
 ## Skills
 
