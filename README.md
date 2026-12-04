@@ -15,6 +15,7 @@ All projects here are built with AI assistance: an AI assistant writes and tests
 | [crypto-markets-dashboard](https://github.com/faisalakbawi/crypto-markets-dashboard) | Arabic/English crypto dashboard with IQD, SAR and AED prices and its own market-mood gauge. | Next.js, TypeScript, PostgreSQL |
 | [finance-news-tracker](https://github.com/faisalakbawi/finance-news-tracker) | Arabic/English finance news from 6 RSS feeds, search, filters and charts. | Next.js, TypeScript, PostgreSQL |
 | [eval-results-explorer](https://github.com/faisalakbawi/eval-results-explorer) | Browser for the agent-eval runs above: 9 runs and 384 task results in PostgreSQL (migrations, SQL views, ranking, paired comparison with a sign test), server-rendered pages, DB-backed tests. Local only, not deployed. | Next.js, TypeScript, PostgreSQL |
+| [job-search-tracker](https://github.com/faisalakbawi/job-search-tracker) | Job application tracker: board, notes, and stats from a PostgreSQL status-event log kept by a database trigger. 10 database tests. Local, single user, not deployed. | Next.js, TypeScript, PostgreSQL |
 | [faisalbot-ai-analyst](https://github.com/faisalakbawi/faisalbot-ai-analyst) | Early AI data cleaning and analysis app (2025). | Python, LangChain |
 
 More AI-engineering projects are being added.
